@@ -1,6 +1,27 @@
 # The Role of ATP and Ion Activity in the Emergence of Epileptiform Activity (PYTHON)
 
-Authors : Guillaume Girier, Piotr Suffczynski, Ko Matsui, Jan Kudlácek, Anna Svobodová, Premysl Jiruška, Jaroslav Hlinka, and Helmut Schmidt.
+<p>
+  <strong>Authors:</strong>
+  Guillaume Girier<sup>1</sup>,
+  Piotr Suffczynski<sup>2</sup>,
+  Ko Matsui<sup>3,4</sup>,
+  Jan Kudláček<sup>5</sup>,
+  Anna Svobodová<sup>5,6</sup>,
+  Přemysl Jiruška<sup>5</sup>,
+  Jaroslav Hlinka<sup>1,7</sup>,
+  and Helmut Schmidt<sup>1</sup>
+</p>
+
+<p>
+  <sup>1</sup> Department of Complex Systems, Institute of Computer Science of the Czech Academy of Sciences, Prague, Czech Republic<br/>
+  <sup>2</sup> Department of Biomedical Physics, Faculty of Physics, University of Warsaw, Warsaw, Poland<br/>
+  <sup>3</sup> Super-network Brain Physiology, Graduate School of Life Sciences, Tohoku University, Sendai, Japan<br/>
+  <sup>4</sup> Super-network Brain Physiology, Graduate School of Medicine, Tohoku University, Sendai, Japan<br/>
+  <sup>5</sup> Department of Physiology, Second Faculty of Medicine, Charles University, Prague, Czech Republic<br/>
+  <sup>6</sup> Department of Circuit Theory, Faculty of Electrical Engineering, Czech Technical University, Prague, Czech Republic<br/>
+  <sup>7</sup> National Institute of Mental Health, Klecany, Czech Republic
+</p>
+
 
 Contact : guillaumegirier@gmail.com
 
