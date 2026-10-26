@@ -17,7 +17,7 @@ We examined how these mechanisms, together with neuronal excitability thresholds
   <img src="Model-Figure/Fig0.png" alt="Extended Epileptor-2 Model Schematic" width="750"/>
 </p>
 
-<p align="center">
+<p align="justify">
   <strong>Figure 1.</strong>
   Schematic representation of extended Epileptor-2 dynamics under homeostatic and epileptiform conditions.
   Under homeostatic conditions, extracellular potassium concentration is maintained at
