@@ -32,6 +32,10 @@ Matplolib : v. 3.9.2
 
 Scipy : v. 1.13.1
 
+Numba	: v. 0.59.1
+
+Plotly :	v. 5.24.1
+
 ## Bibliography :
 
 [1] Chizhov AV, Zefirov AV, Amakhin DV, Smirnova EY, Zaitsev AV (2018) Minimal model of interictal and ictal discharges “Epileptor-2”. PLOS Computational Biology 14(5): e1006186. https://doi.org/10.1371/journal.pcbi.1006186
