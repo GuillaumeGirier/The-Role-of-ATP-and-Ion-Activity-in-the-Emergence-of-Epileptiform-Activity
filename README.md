@@ -1,2 +1,45 @@
-# The-Role-of-ATP-and-Ion-Activity-in-the-Emergence-of-Epileptiform-Activity
-The Role of ATP and Ion Activity in the Emergence of Epileptiform Activity
+# The Role of ATP and Ion Activity in the Emergence of Epileptiform Activity (PYTHON)
+
+Authors : Guillaume Girier, Piotr Suffczynski, Ko Matsui, Jan Kudlácek, Anna Svobodová, Premysl Jiruška, Jaroslav Hlinka, and Helmut Schmidt.
+
+Contact : guillaumegirier@gmail.com
+
+## Abstract :
+
+Epilepsy is characterized by spontaneous episodes of excessive neuronal activity that can take different forms, including brief recurrent seizures, prolonged seizure states, and sustained depolarization. What determines which of these states emerges remains unclear. Here, we used computational simulations to examine how ATP-dependent Na+/K+-ATPase activity and astrocytic potassium buffering contribute to these state transitions. The simulations were constrained using previously published electrophysiological recordings and neuronal ATP-sensitive fluorescence measurements. Reducing ATP production prolonged seizure-like activity, whereas reducing astrocytic potassium clearance promoted extracellular potassium accumulation and ultimately drove the system into a sustained depolarized state. Changes in neuronal excitability further influenced whether seizure-like activity emerged under near-physiological extracellular potassium conditions. These results suggest that metabolic limitation, potassium-clearance failure, and neuronal excitability make distinct contributions to transitions between epileptic states.
+
+### Goal :
+
+In this study, we developed an extension of the Epileptor-2 framework [1, 2] by incorporating ATP-dependent energetic constraints on Na-K pump dynamics, together with astrocytic potassium buffering.
+We examined how these mechanisms, together with neuronal excitability thresholds, jointly shape seizure dynamics and their transitions between distinct regimes.
+
+## Repository organization :
+
+In this github, several notebooks are proposed:
+
+
+
+## Prerequisites :
+
+Python : v. 3.12.4
+
+Numpy : v. 1.26.0
+
+Matplolib : v. 3.9.2
+
+Scipy : v. 1.13.1
+
+## Bibliography :
+
+[1] Chizhov AV, Zefirov AV, Amakhin DV, Smirnova EY, Zaitsev AV (2018) Minimal model of interictal and ictal discharges “Epileptor-2”. PLOS Computational Biology 14(5): e1006186. https://doi.org/10.1371/journal.pcbi.1006186
+
+[2] Guillaume Girier, Isa Dallmer-Zerbe, Jan Chvojka, Jan Kudlacek, Premysl Jiruska, Jaroslav Hlinka, and Helmut Schmidt. Ion dynamics underlying the seizure delay effect of low-frequency electricalstimulation. PLOS Computational Biology, 21(12):e1013838, 2025. doi: 10.1371/journal.pcbi.1013838
+
+## License :
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program. If not, see <https://www.gnu.org/licenses/>. 3
+
