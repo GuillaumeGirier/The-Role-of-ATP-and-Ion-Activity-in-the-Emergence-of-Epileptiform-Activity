@@ -11,7 +11,26 @@ Epilepsy is characterized by spontaneous episodes of excessive neuronal activity
 ## Model :
 
 <p align="center">
-  <img src="Model-Figure/Fig0.png" alt="Model Figure" width="600"/>
+  <img src="Model-Figure/Fig0.png" alt="Extended Epileptor-2 Model Schematic" width="750"/>
+</p>
+
+<p align="center">
+  <strong>Figure 1.</strong>
+  Schematic representation of extended Epileptor-2 dynamics under homeostatic and epileptiform conditions.
+  Under homeostatic conditions, extracellular potassium concentration is maintained at
+  <em>K</em><sub>bath</sub> = 3 mM, keeping the model in a resting state, with balanced ion exchange
+  between the neuron, the extracellular space (ECS), and the bath via the Na<sup>+</sup>/K<sup>+</sup>-ATPase
+  (NKA) and K<sup>+</sup> glial buffering.
+  Under epileptiform conditions,
+  (1) an increase in bath potassium concentration (<em>K</em><sub>bath</sub>), mimicking the
+  <em>in vitro</em> protocol, raises extracellular potassium;
+  (2) this depolarizes the membrane potential (<em>V</em>) and reduces the slow permittivity variable
+  (<em>x</em><sub>D</sub>);
+  (3) the resulting firing-rate-dependent ion transfers drive an accumulation of intracellular sodium
+  ([Na<sup>+</sup>]<sub>i</sub>) and extracellular potassium ([K<sup>+</sup>]<sub>o</sub>);
+  (4) this triggers increased NKA activity, which compensates for the ion imbalance at the cost of
+  depleting the available ATP pool.
+  Together, these mechanisms generate periodic seizure-like events (SLEs) in the model.
 </p>
 
 ## Goal :
