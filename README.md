@@ -13,14 +13,13 @@ Epilepsy is characterized by spontaneous episodes of excessive neuronal activity
 In this study, we developed an extension of the Epileptor-2 framework [1, 2] by incorporating ATP-dependent energetic constraints on Na-K pump dynamics, together with astrocytic potassium buffering.
 We examined how these mechanisms, together with neuronal excitability thresholds, jointly shape seizure dynamics and their transitions between distinct regimes.
 
-## AI-assisted refactoring :
-
-The core code was entirely handcrafted. Claude AI (Anthropic) was used to improve code readability and apply optimizations, without altering the original logic.
-
 ## Repository organization :
 
 In this github, each notebook is made to reproduce one (sub-)figure of the article.
 
+Please, note that we do not provide experimental data in this repository. 
+The previously acquired <i>in vivo</i> an <i>in vitro</i>-related experimental data used in this study are available from Premysl Jiruska upon reasonable request (jiruskapremysl@gmail.com).
+The previously acquired ATP-related experimental data used in this study are available from Ko Matsui upon reasonable request (matsui@tohoku.ac.jp).
 
 ## Prerequisites :
 
@@ -35,6 +34,10 @@ Scipy : v. 1.13.1
 Numba	: v. 0.59.1
 
 Plotly :	v. 5.24.1
+
+## AI-assisted refactoring :
+
+The core code was entirely handcrafted. Claude AI (Anthropic) was used to improve code readability and apply optimizations, without altering the original logic.
 
 ## Bibliography :
 
