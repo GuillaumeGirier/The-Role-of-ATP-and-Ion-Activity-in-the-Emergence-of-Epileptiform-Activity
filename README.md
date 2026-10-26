@@ -8,6 +8,12 @@ Contact : guillaumegirier@gmail.com
 
 Epilepsy is characterized by spontaneous episodes of excessive neuronal activity that can take different forms, including brief recurrent seizures, prolonged seizure states, and sustained depolarization. What determines which of these states emerges remains unclear. Here, we used computational simulations to examine how ATP-dependent Na+/K+-ATPase activity and astrocytic potassium buffering contribute to these state transitions. The simulations were constrained using previously published electrophysiological recordings and neuronal ATP-sensitive fluorescence measurements. Reducing ATP production prolonged seizure-like activity, whereas reducing astrocytic potassium clearance promoted extracellular potassium accumulation and ultimately drove the system into a sustained depolarized state. Changes in neuronal excitability further influenced whether seizure-like activity emerged under near-physiological extracellular potassium conditions. These results suggest that metabolic limitation, potassium-clearance failure, and neuronal excitability make distinct contributions to transitions between epileptic states.
 
+## Model :
+
+<p align="center">
+  <img src="Model-Figure/Fig0.png" alt="Model Figure" width="600"/>
+</p>
+
 ## Goal :
 
 In this study, we developed an extension of the Epileptor-2 framework [1, 2] by incorporating ATP-dependent energetic constraints on Na-K pump dynamics, together with astrocytic potassium buffering.
