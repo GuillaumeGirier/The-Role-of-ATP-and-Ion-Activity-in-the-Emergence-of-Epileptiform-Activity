@@ -10,6 +10,9 @@ Epilepsy is characterized by spontaneous episodes of excessive neuronal activity
 
 ## Model :
 
+In this study, we developed an extension of the Epileptor-2 framework [1, 2] by incorporating ATP-dependent energetic constraints on Na-K pump dynamics, together with astrocytic potassium buffering.
+We examined how these mechanisms, together with neuronal excitability thresholds, jointly shape seizure dynamics and their transitions between distinct regimes.
+
 <p align="center">
   <img src="Model-Figure/Fig0.png" alt="Extended Epileptor-2 Model Schematic" width="750"/>
 </p>
@@ -32,11 +35,6 @@ Epilepsy is characterized by spontaneous episodes of excessive neuronal activity
   depleting the available ATP pool.
   Together, these mechanisms generate periodic seizure-like events (SLEs) in the model.
 </p>
-
-## Goal :
-
-In this study, we developed an extension of the Epileptor-2 framework [1, 2] by incorporating ATP-dependent energetic constraints on Na-K pump dynamics, together with astrocytic potassium buffering.
-We examined how these mechanisms, together with neuronal excitability thresholds, jointly shape seizure dynamics and their transitions between distinct regimes.
 
 ## Repository organization :
 
